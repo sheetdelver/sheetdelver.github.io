@@ -7,6 +7,7 @@ const releaseRepos = [
   { id: 'shadowdark', name: 'sd-shadowdark' },
   { id: 'morkborg', name: 'sd-morkborg' },
   { id: 'dnd5e', name: 'sd-dnd5e' },
+  { id: 'coc7', name: 'sd-coc7' },
 ];
 
 const themeButtons = document.querySelectorAll('[data-theme-choice]');

@@ -96,18 +96,37 @@ fixed the character name breaking mid-word on narrow phones.
 |---|---|---|
 | `s05-morkborg-phone` | S05 | Mörk Borg sheet, phone, first screen with the section bar |
 
-## D&D 5e (experimental) — 2026-10-15 (Core 0.18.0)
+## D&D 5e — 2026-12-29 (Core 0.27.1)
 
-- SheetDelver Core 0.18.0, D&D 5e module 0.4.1 on the Foundry system
-  dnd5e 6.0.2; pixel-identical under Core 0.18.1, not recaptured since
-- One level 1 fighter built from SRD 5.1 compendium content (CC BY 4.0)
-  with Foundry's default portrait; the world's premium-module background
-  and the system's licensed hero tokens were not used
-- Desktop 1440×960
+- SheetDelver Core 0.27.1, D&D 5e module 0.5.0 on the Foundry system
+  dnd5e 6.1.2, Foundry VTT 14.371
+- One level 5 gnome wizard ("Isolde"), imported from the system's SRD 5.2
+  premade characters (CC BY 4.0, attribution on the page) and owned by the
+  test player. Foundry's default portrait; the two class and subclass icons
+  (system artwork) were replaced with Foundry core icons. The default
+  Wizard sheet theme. Sheet values match Foundry's own derived values (AC,
+  initiative, saves, skills, passives, HP)
+- Desktop 1440×900, phone 390×844
 
 | File | Slot | Source view |
 |---|---|---|
-| `s14-dnd5e` | S14 | D&D 5e sheet, desktop, 4:3 crop |
+| `s14-dnd5e-desktop` | S14 | D&D 5e sheet, Overview tab, desktop, 16:10 crop ending between skill rows, above Senses |
+| `s24-dnd5e-phone` | S24 | D&D 5e sheet, phone, first screen with the section bar |
+
+## Call of Cthulhu (experimental) — 2026-12-29 (Core 0.27.1)
+
+- SheetDelver Core 0.27.1, Call of Cthulhu module 0.1.1 on the community
+  Foundry system CoC7 9.2, Foundry VTT 14.371
+- One disposable investigator ("Margaret Ellery", invented name and story)
+  made from a test investigator with the system's default skills, owned by
+  the test player. Foundry's default portrait; no Chaosium or other
+  published content in view. The world's system background was replaced
+  with the public-domain Doré plate used by the other test worlds
+- Desktop 1200×900
+
+| File | Slot | Source view |
+|---|---|---|
+| `s25-coc7` | S25 | Investigator tab (header, tabs, eight characteristics with Hard and Extreme values), 16:10 crop from below the top bar to the end of Characteristics |
 
 ## Social card — 2026-11-08
 
