@@ -1,5 +1,14 @@
 # Website Changes
 
+## 2026-12-29 — D&D 5e and Call of Cthulhu
+
+- Promoted D&D 5e to full card
+- Added D&D 5e screenshots
+- Added Call of Cthulhu tile
+- Listed Call of Cthulhu releases
+- Added SRD 5.2 attribution
+- Noted module enablement step
+
 ## 2026-11-08 — Shadowdark 1.0
 
 - Added Shadowdark page
