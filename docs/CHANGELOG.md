@@ -7,6 +7,7 @@
 - Added Call of Cthulhu tile
 - Listed Call of Cthulhu releases
 - Added SRD 5.2 attribution
+- Noted module enablement step
 
 ## 2026-11-08 — Shadowdark 1.0
 
